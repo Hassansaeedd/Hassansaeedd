@@ -138,7 +138,7 @@ Built correlation layer for traces and logs, implemented alert enrichment and ru
 ## Experience
 
 ### Senior Software Engineer — Enterprise Systems
-CompanyXYZ • 2021 — Present  
+PMS Pvt.Ltd • 2021 — Present  
 Designed and operated large-scale microservices and machine learning features used by enterprise customers.
 
 - Led architecture and implementation of a fault-tolerant event ingestion pipeline using Kafka and Go.
